@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Saúde</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0f766e">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="VidaEmDia">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="icon" type="image/png" href="icon-192.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#inicio"><i class="bi bi-heart-pulse-fill"></i> VIDAEMDIA</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">INÍCIO</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#consultas">CONSULTAS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#medicamentos">MEDICAMENTOS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#historico">HISTÓRICO</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#instalar">COMO INSTALAR</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <section id="inicio" class="container py-4">
+            
+            <div id="carrossel" class="carousel slide rounded-4 overflow-hidden" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carrossel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#carrossel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#carrossel" data-bs-slide-to="2"></button>
+                </div>
+                <div class="carousel-inner">
+
+                    <section class="carousel-item active bg-success text-white slide">
+                        <div class="d-flex flex-column align-items-start px-5 py-5">
+                            <div class="icon display-4"><i class="bi bi-heart-pulse-fill"></i></div>
+                            <h1 class="display-6 fw-bold">SUA SAÚDE, SEMPRE EM DIA</h1>
+                            <p class="lead">Consultas, remédios e medições num só lugar, direto no seu celular.</p>
+                            <a href="#consultas" class="btn btn-light">VER CONSULTAS</a>
+                        </div>
+                    </section>
+
+                    <section class="carousel-item bg-primary text-white slide">
+                        <div class="d-flex flex-column align-items-start px-5 py-5">
+                            <div class="icon display-4"><i class="bi bi-capsule-pill"></i></div>
+                            <h2 class="display-6 fw-bold">NÃO ESQUEÇA NENHUM REMÉDIO</h2>
+                            <p class="lead">Veja os horários de cada medicamento e acompanhe as doses do dia.</p>
+                            <a href="#medicamentos" class="btn btn-light">VER MEDICAMENTOS</a>
+                        </div>
+                    </section>
+
+                    <section class="carousel-item bg-dark text-white slide">
+                        <div class="d-flex flex-column align-items-start px-5 py-5">
+                            <div class="icon display-4"><i class="bi bi-phone"></i></div>
+                            <h2 class="display-6 fw-bold">INSTALE NO SEU APARELHO</h2>
+                            <p class="lead">Tenha o app na tela inicial do Android, iPhone ou computador.</p>
+                            <a href="#instalar" class="btn btn-light">COMO INSTALAR</a>
+                        </div>
+                    </section>
+
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carrossel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carrossel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+
+            <div class="row g-3 mt-1">
+
+                <div class="col-6 col-lg-3">
+                    <section class="card h-100 border-0 shadow-sm resumo">
+                        <div class="card-body">
+                            <div class="icon fs-3 text-success"><i class="bi bi-calendar-check"></i></div>
+                            <h3 class="h6 text-secondary">PRÓXIMA CONSULTA</h3>
+                            <ul class="list-unstyled mb-0">
+                                <li class="h4 fw-bold">27/11</li>
+                                <li class="small text-secondary">Cardiologia, 09:30</li>
+                            </ul>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <section class="card h-100 border-0 shadow-sm resumo">
+                        <div class="card-body">
+                            <div class="icon fs-3 text-primary"><i class="bi bi-capsule"></i></div>
+                            <h3 class="h6 text-secondary">DOSES POR DIA</h3>
+                            <ul class="list-unstyled mb-0">
+                                <li class="h4 fw-bold">7 doses</li>
+                                <li class="small text-secondary">4 medicamentos</li>
+                            </ul>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <section class="card h-100 border-0 shadow-sm resumo">
+                        <div class="card-body">
+                            <div class="icon fs-3 text-warning"><i class="bi bi-speedometer2"></i></div>
+                            <h3 class="h6 text-secondary">ÚLTIMO PESO</h3>
+                            <ul class="list-unstyled mb-0">
+                                <li class="h4 fw-bold">80,4 kg</li>
+                                <li class="small text-secondary">17/11/2026</li>
+                            </ul>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <section class="card h-100 border-0 shadow-sm resumo">
+                        <div class="card-body">
+                            <div class="icon fs-3 text-danger"><i class="bi bi-activity"></i></div>
+                            <h3 class="h6 text-secondary">ÚLTIMA PRESSÃO</h3>
+                            <ul class="list-unstyled mb-0">
+                                <li class="h4 fw-bold">121/79</li>
+                                <li class="small text-secondary">17/11/2026</li>
+                            </ul>
+                        </div>
+                    </section>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+
+        <section id="consultas" class="container py-5">
+
+            <div class="row align-items-center g-2 mb-3">
+                <div class="col-12 col-md">
+                    <h2 class="fw-bold text-success mb-0">CONSULTAS</h2>
+                    <p class="text-secondary mb-0">Organize suas idas ao médico.</p>
+                </div>
+                <div class="col-12 col-md-auto">
+                    <button type="button" class="btn btn-success w-100" data-bs-toggle="modal" data-bs-target="#modalConsulta">NOVA CONSULTA</button>
+                </div>
+            </div>
+
+            <ul class="nav nav-pills mb-3">
+                <li class="nav-item">
+                    <button class="nav-link active" type="button" data-bs-toggle="pill" data-bs-target="#proximas">PRÓXIMAS</button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link" type="button" data-bs-toggle="pill" data-bs-target="#realizadas">REALIZADAS</button>
+                </li>
+            </ul>
+
+            <div class="tab-content">
+
+                <div class="tab-pane fade show active" id="proximas">
+                    <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3">
+
+                        <div class="col">
+                            <section class="card h-100 border-success shadow-sm consulta ativo">
+                                <div class="card-body">
+                                    <span class="badge text-bg-danger">CARDIOLOGIA</span>
+                                    <span class="badge text-bg-success">AGENDADA</span>
+                                    <h3 class="h5 mt-2">Dra. Helena Duarte</h3>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><i class="bi bi-calendar-event text-success"></i> 27/11/2026 às 09:30</li>
+                                        <li><i class="bi bi-geo-alt text-success"></i> Clínica CardioVida, sala 204</li>
+                                        <li class="small text-secondary mt-2">Levar o último eletrocardiograma.</li>
+                                    </ul>
+                                </div>
+                            </section>
+                        </div>
+
+                        <div class="col">
+                            <section class="card h-100 border-success shadow-sm consulta ativo">
+                                <div class="card-body">
+                                    <span class="badge text-bg-primary">CLÍNICA GERAL</span>
+                                    <span class="badge text-bg-success">AGENDADA</span>
+                                    <h3 class="h5 mt-2">Dr. Marcos Vinícius Lopes</h3>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><i class="bi bi-calendar-event text-success"></i> 08/12/2026 às 14:00</li>
+                                        <li><i class="bi bi-geo-alt text-success"></i> Posto de Saúde Central</li>
+                                        <li class="small text-secondary mt-2">Retorno para avaliar exames de sangue.</li>
+                                    </ul>
+                                </div>
+                            </section>
+                        </div>
+
+                        <div class="col">
+                            <section class="card h-100 border-success shadow-sm consulta ativo">
+                                <div class="card-body">
+                                    <span class="badge text-bg-warning">DERMATOLOGIA</span>
+                                    <span class="badge text-bg-success">AGENDADA</span>
+                                    <h3 class="h5 mt-2">Dra. Camila Rocha</h3>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><i class="bi bi-calendar-event text-success"></i> 21/12/2026 às 10:15</li>
+                                        <li><i class="bi bi-geo-alt text-success"></i> Centro Médico Bem-Estar</li>
+                                    </ul>
+                                </div>
+                            </section>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="realizadas">
+                    <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3">
+
+                        <div class="col">
+                            <section class="card h-100 border-secondary opacity-75 consulta inativo">
+                                <div class="card-body">
+                                    <span class="badge text-bg-info">OFTALMOLOGIA</span>
+                                    <span class="badge text-bg-secondary">REALIZADA</span>
+                                    <h3 class="h5 mt-2">Dr. Rafael Teixeira</h3>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><i class="bi bi-calendar-event"></i> 03/11/2026 às 08:00</li>
+                                        <li><i class="bi bi-geo-alt"></i> Instituto da Visão</li>
+                                        <li class="small text-secondary mt-2">Receita de óculos atualizada.</li>
+                                    </ul>
+                                </div>
+                            </section>
+                        </div>
+
+                        <div class="col">
+                            <section class="card h-100 border-secondary opacity-75 consulta inativo">
+                                <div class="card-body">
+                                    <span class="badge text-bg-success">NUTRIÇÃO</span>
+                                    <span class="badge text-bg-secondary">REALIZADA</span>
+                                    <h3 class="h5 mt-2">Dra. Juliana Prado</h3>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><i class="bi bi-calendar-event"></i> 08/10/2026 às 16:30</li>
+                                        <li><i class="bi bi-geo-alt"></i> Espaço Nutri Vida</li>
+                                        <li class="small text-secondary mt-2">Plano alimentar entregue.</li>
+                                    </ul>
+                                </div>
+                            </section>
+                        </div>
+
+                        <div class="col">
+                            <section class="card h-100 border-secondary opacity-75 consulta inativo">
+                                <div class="card-body">
+                                    <span class="badge text-bg-dark">ORTOPEDIA</span>
+                                    <span class="badge text-bg-secondary">REALIZADA</span>
+                                    <h3 class="h5 mt-2">Dr. Paulo Henrique Matos</h3>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><i class="bi bi-calendar-event"></i> 25/08/2026 às 11:00</li>
+                                        <li><i class="bi bi-geo-alt"></i> Hospital Ortopédico</li>
+                                        <li class="small text-secondary mt-2">Alta da fisioterapia.</li>
+                                    </ul>
+                                </div>
+                            </section>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+
+        <section id="medicamentos" class="bg-white py-5">
+            <div class="container">
+
+                <div class="row align-items-center g-2 mb-3">
+                    <div class="col-12 col-md">
+                        <h2 class="fw-bold text-success mb-0">MEDICAMENTOS</h2>
+                        <p class="text-secondary mb-0">Toque no horário para marcar a dose como tomada.</p>
+                    </div>
+                    <div class="col-12 col-md-auto">
+                        <button type="button" class="btn btn-success w-100" data-bs-toggle="modal" data-bs-target="#modalMed">NOVO MEDICAMENTO</button>
+                    </div>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3">
+
+                    <div class="col">
+                        <section class="card h-100 border-primary shadow-sm medicamento losartana">
+                            <div class="card-body">
+                                <span class="badge text-bg-primary">50 MG</span>
+                                <h3 class="h5 mt-2">Losartana</h3>
+                                <p class="small text-secondary">Tomar com água.</p>
+                                <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0">
+                                    <li>
+                                        <input type="checkbox" class="btn-check" id="losartana1">
+                                        <label class="btn btn-sm btn-outline-primary" for="losartana1">08:00</label>
+                                    </li>
+                                    <li>
+                                        <input type="checkbox" class="btn-check" id="losartana2">
+                                        <label class="btn btn-sm btn-outline-primary" for="losartana2">20:00</label>
+                                    </li>
+                                </ul>
+                            </div>
+                        </section>
+                    </div>
+
+                    <div class="col">
+                        <section class="card h-100 border-primary shadow-sm medicamento metformina">
+                            <div class="card-body">
+                                <span class="badge text-bg-primary">850 MG</span>
+                                <h3 class="h5 mt-2">Metformina</h3>
+                                <p class="small text-secondary">Tomar junto com as refeições.</p>
+                                <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0">
+                                    <li>
+                                        <input type="checkbox" class="btn-check" id="metformina1">
+                                        <label class="btn btn-sm btn-outline-primary" for="metformina1">08:00</label>
+                                    </li>
+                                    <li>
+                                        <input type="checkbox" class="btn-check" id="metformina2">
+                                        <label class="btn btn-sm btn-outline-primary" for="metformina2">13:00</label>
+                                    </li>
+                                    <li>
+                                        <input type="checkbox" class="btn-check" id="metformina3">
+                                        <label class="btn btn-sm btn-outline-primary" for="metformina3">20:00</label>
+                                    </li>
+                                </ul>
+                            </div>
+                        </section>
+                    </div>
+
+                    <div class="col">
+                        <section class="card h-100 border-primary shadow-sm medicamento vitamina">
+                            <div class="card-body">
+                                <span class="badge text-bg-primary">2000 UI</span>
+                                <h3 class="h5 mt-2">Vitamina D</h3>
+                                <p class="small text-secondary">Uma cápsula por dia.</p>
+                                <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0">
+                                    <li>
+                                        <input type="checkbox" class="btn-check" id="vitamina1">
+                                        <label class="btn btn-sm btn-outline-primary" for="vitamina1">09:00</label>
+                                    </li>
+                                </ul>
+                            </div>
+                        </section>
+                    </div>
+
+                    <div class="col">
+                        <section class="card h-100 border-primary shadow-sm medicamento omeprazol">
+                            <div class="card-body">
+                                <span class="badge text-bg-primary">20 MG</span>
+                                <h3 class="h5 mt-2">Omeprazol</h3>
+                                <p class="small text-secondary">Em jejum, 30 min antes do café.</p>
+                                <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0">
+                                    <li>
+                                        <input type="checkbox" class="btn-check" id="omeprazol1">
+                                        <label class="btn btn-sm btn-outline-primary" for="omeprazol1">07:00</label>
+                                    </li>
+                                </ul>
+                            </div>
+                        </section>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+
+
+        <section id="historico" class="container py-5">
+
+            <div class="row align-items-center g-2 mb-3">
+                <div class="col-12 col-md">
+                    <h2 class="fw-bold text-success mb-0">HISTÓRICO DE SAÚDE</h2>
+                    <p class="text-secondary mb-0">Peso, pressão arterial, glicemia e batimentos.</p>
+                </div>
+                <div class="col-12 col-md-auto">
+                    <button type="button" class="btn btn-success w-100" data-bs-toggle="modal" data-bs-target="#modalRegistro">NOVO REGISTRO</button>
+                </div>
+            </div>
+
+            <div class="row g-3">
+
+                <div class="col-12 col-lg-4">
+                    <section class="card h-100 border-0 shadow-sm peso">
+                        <div class="card-body">
+                            <h3 class="h5 text-success">EVOLUÇÃO DO PESO</h3>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex justify-content-between px-0">
+                                    <span class="text-secondary">06/10/2026</span>
+                                    <strong>82,4 kg</strong>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between px-0">
+                                    <span class="text-secondary">17/11/2026</span>
+                                    <strong>80,4 kg</strong>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between px-0">
+                                    <span>Variação no período</span>
+                                    <strong class="text-success">-2,0 kg</strong>
+                                </li>
+                            </ul>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="col-12 col-lg-8">
+                    <section class="card border-0 shadow-sm overflow-hidden tabela">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle mb-0">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>DATA</th>
+                                        <th>PESO</th>
+                                        <th>PRESSÃO</th>
+                                        <th class="d-none d-sm-table-cell">GLICEMIA</th>
+                                        <th class="d-none d-sm-table-cell">BATIMENTOS</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>17/11/2026</td>
+                                        <td>80,4 kg</td>
+                                        <td><span class="badge text-bg-success">121/79</span></td>
+                                        <td class="d-none d-sm-table-cell">93 mg/dL</td>
+                                        <td class="d-none d-sm-table-cell">69 bpm</td>
+                                    </tr>
+                                    <tr>
+                                        <td>10/11/2026</td>
+                                        <td>80,7 kg</td>
+                                        <td><span class="badge text-bg-success">120/78</span></td>
+                                        <td class="d-none d-sm-table-cell">97 mg/dL</td>
+                                        <td class="d-none d-sm-table-cell">72 bpm</td>
+                                    </tr>
+                                    <tr>
+                                        <td>03/11/2026</td>
+                                        <td>81,0 kg</td>
+                                        <td><span class="badge text-bg-success">122/80</span></td>
+                                        <td class="d-none d-sm-table-cell">94 mg/dL</td>
+                                        <td class="d-none d-sm-table-cell">70 bpm</td>
+                                    </tr>
+                                    <tr>
+                                        <td>27/10/2026</td>
+                                        <td>81,3 kg</td>
+                                        <td><span class="badge text-bg-success">124/80</span></td>
+                                        <td class="d-none d-sm-table-cell">99 mg/dL</td>
+                                        <td class="d-none d-sm-table-cell">71 bpm</td>
+                                    </tr>
+                                    <tr>
+                                        <td>20/10/2026</td>
+                                        <td>81,6 kg</td>
+                                        <td><span class="badge text-bg-warning">130/85</span></td>
+                                        <td class="d-none d-sm-table-cell">95 mg/dL</td>
+                                        <td class="d-none d-sm-table-cell">76 bpm</td>
+                                    </tr>
+                                    <tr>
+                                        <td>13/10/2026</td>
+                                        <td>82,0 kg</td>
+                                        <td><span class="badge text-bg-success">126/82</span></td>
+                                        <td class="d-none d-sm-table-cell">102 mg/dL</td>
+                                        <td class="d-none d-sm-table-cell">72 bpm</td>
+                                    </tr>
+                                    <tr>
+                                        <td>06/10/2026</td>
+                                        <td>82,4 kg</td>
+                                        <td><span class="badge text-bg-success">128/84</span></td>
+                                        <td class="d-none d-sm-table-cell">98 mg/dL</td>
+                                        <td class="d-none d-sm-table-cell">74 bpm</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+                </div>
+
+            </div>
+
+            <p class="small text-secondary mt-2 mb-0">As cores da pressão são só uma referência visual e não substituem a orientação do seu médico.</p>
+
+        </section>
+
+
+
+
+        <section id="instalar" class="bg-white py-5">
+            <div class="container">
+
+                <div class="text-center mb-4">
+                    <h2 class="fw-bold text-success">COMO INSTALAR O APP</h2>
+                    <p class="text-secondary mb-0">Instale o VidaEmDia no seu aparelho e abra direto da tela inicial.</p>
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <section class="card h-100 border-2 android">
+                            <div class="card-body">
+                                <div class="icon display-4 text-success"><i class="bi bi-android2"></i></div>
+                                <h3 class="h4">ANDROID</h3>
+                                <p class="text-secondary">Google Chrome</p>
+                                <ol class="ps-3 mb-0">
+                                    <li>Abra o link do app no <strong>Google Chrome</strong>.</li>
+                                    <li>Toque nos <strong>três pontinhos</strong> <i class="bi bi-three-dots-vertical"></i> no canto superior direito.</li>
+                                    <li>Escolha <strong>"Adicionar à tela inicial"</strong> (ou "Instalar app").</li>
+                                    <li>Confirme em <strong>"Instalar"</strong>. O ícone aparece na sua tela inicial.</li>
+                                </ol>
+                            </div>
+                        </section>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <section class="card h-100 border-2 ios">
+                            <div class="card-body">
+                                <div class="icon display-4 text-dark"><i class="bi bi-apple"></i></div>
+                                <h3 class="h4">IPHONE / IPAD</h3>
+                                <p class="text-secondary">Safari</p>
+                                <ol class="ps-3 mb-0">
+                                    <li>Abra o link do app no <strong>Safari</strong>.</li>
+                                    <li>Toque no botão <strong>Compartilhar</strong> <i class="bi bi-box-arrow-up"></i> na barra do navegador.</li>
+                                    <li>Role a lista e toque em <strong>"Adicionar à Tela de Início"</strong> <i class="bi bi-plus-square"></i>.</li>
+                                    <li>Toque em <strong>"Adicionar"</strong> no canto superior direito.</li>
+                                </ol>
+                            </div>
+                        </section>
+                    </div>
+
+                    <div class="col-12 col-lg-4">
+                        <section class="card h-100 border-2 desktop">
+                            <div class="card-body">
+                                <div class="icon display-4 text-primary"><i class="bi bi-laptop"></i></div>
+                                <h3 class="h4">COMPUTADOR</h3>
+                                <p class="text-secondary">Chrome ou Edge</p>
+                                <ol class="ps-3 mb-0">
+                                    <li>Abra o link do app no <strong>Chrome</strong> ou no <strong>Edge</strong>.</li>
+                                    <li>Na barra de endereço, clique no <strong>ícone de instalar</strong> <i class="bi bi-box-arrow-in-down"></i> à direita da URL.</li>
+                                    <li>Clique em <strong>"Instalar"</strong> na janelinha que aparecer.</li>
+                                    <li>O app abre em uma janela própria e fica no menu iniciar.</li>
+                                </ol>
+                            </div>
+                        </section>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <h3 class="h6">VIDAEMDIA - AGENDA DE SAÚDE PESSOAL</h3>
+        <p class="small mb-0 opacity-75">Projeto acadêmico de Algoritmos e Linguagem de Programação. Não substitui orientação médica.</p>
+    </footer>
+
+
+
+
+    <div class="modal fade" id="modalConsulta" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <form class="modal-content" action="#" method="get">
+                <div class="modal-header">
+                    <h3 class="modal-title h5">NOVA CONSULTA</h3>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-3">
+                        <div class="col-7">
+                            <label for="cData" class="form-label">Data</label>
+                            <input type="date" class="form-control" id="cData" name="data" required>
+                        </div>
+                        <div class="col-5">
+                            <label for="cHora" class="form-label">Hora</label>
+                            <input type="time" class="form-control" id="cHora" name="hora" required>
+                        </div>
+                        <div class="col-12">
+                            <label for="cMedico" class="form-label">Médico(a)</label>
+                            <input type="text" class="form-control" id="cMedico" name="medico" maxlength="60" placeholder="Ex.: Dra. Ana Souza" required>
+                        </div>
+                        <div class="col-12">
+                            <label for="cEsp" class="form-label">Especialidade</label>
+                            <select class="form-select" id="cEsp" name="especialidade" required>
+                                <option value="">Selecione...</option>
+                                <option>Clínica Geral</option>
+                                <option>Cardiologia</option>
+                                <option>Dermatologia</option>
+                                <option>Endocrinologia</option>
+                                <option>Ginecologia</option>
+                                <option>Neurologia</option>
+                                <option>Nutrição</option>
+                                <option>Odontologia</option>
+                                <option>Oftalmologia</option>
+                                <option>Ortopedia</option>
+                                <option>Pediatria</option>
+                                <option>Urologia</option>
+                                <option>Outra</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <label for="cLocal" class="form-label">Local (opcional)</label>
+                            <input type="text" class="form-control" id="cLocal" name="local" maxlength="80" placeholder="Clínica, hospital ou endereço">
+                        </div>
+                        <div class="col-12">
+                            <label for="cObs" class="form-label">Observações (opcional)</label>
+                            <textarea class="form-control" id="cObs" name="obs" rows="2" maxlength="200" placeholder="Ex.: levar exames anteriores"></textarea>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">CANCELAR</button>
+                    <button type="submit" class="btn btn-success">SALVAR</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+
+
+    <div class="modal fade" id="modalMed" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <form class="modal-content" action="#" method="get">
+                <div class="modal-header">
+                    <h3 class="modal-title h5">NOVO MEDICAMENTO</h3>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-3">
+                        <div class="col-12 col-sm-7">
+                            <label for="mNome" class="form-label">Nome</label>
+                            <input type="text" class="form-control" id="mNome" name="nome" maxlength="50" placeholder="Ex.: Losartana" required>
+                        </div>
+                        <div class="col-12 col-sm-5">
+                            <label for="mDose" class="form-label">Dose</label>
+                            <input type="text" class="form-control" id="mDose" name="dose" maxlength="30" placeholder="Ex.: 50 mg" required>
+                        </div>
+                        <div class="col-4">
+                            <label for="mH1" class="form-label">Horário 1</label>
+                            <input type="time" class="form-control" id="mH1" name="horario1" required>
+                        </div>
+                        <div class="col-4">
+                            <label for="mH2" class="form-label">Horário 2</label>
+                            <input type="time" class="form-control" id="mH2" name="horario2">
+                        </div>
+                        <div class="col-4">
+                            <label for="mH3" class="form-label">Horário 3</label>
+                            <input type="time" class="form-control" id="mH3" name="horario3">
+                        </div>
+                        <div class="col-12">
+                            <label for="mObs" class="form-label">Observações (opcional)</label>
+                            <textarea class="form-control" id="mObs" name="obs" rows="2" maxlength="150" placeholder="Ex.: tomar em jejum"></textarea>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">CANCELAR</button>
+                    <button type="submit" class="btn btn-success">SALVAR</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+
+
+    <div class="modal fade" id="modalRegistro" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <form class="modal-content" action="#" method="get">
+                <div class="modal-header">
+                    <h3 class="modal-title h5">NOVO REGISTRO</h3>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-3">
+                        <div class="col-12">
+                            <label for="rData" class="form-label">Data da medição</label>
+                            <input type="date" class="form-control" id="rData" name="data" required>
+                        </div>
+                        <div class="col-12 col-sm-6">
+                            <label for="rPeso" class="form-label">Peso (kg)</label>
+                            <input type="number" class="form-control" id="rPeso" name="peso" step="0.1" min="1" max="400" placeholder="Ex.: 72.5">
+                        </div>
+                        <div class="col-12 col-sm-6">
+                            <label for="rGlic" class="form-label">Glicemia (mg/dL)</label>
+                            <input type="number" class="form-control" id="rGlic" name="glicemia" min="20" max="800" placeholder="Ex.: 95">
+                        </div>
+                        <div class="col-6">
+                            <label for="rSis" class="form-label">Pressão sistólica</label>
+                            <input type="number" class="form-control" id="rSis" name="sistolica" min="50" max="300" placeholder="120">
+                        </div>
+                        <div class="col-6">
+                            <label for="rDia" class="form-label">Pressão diastólica</label>
+                            <input type="number" class="form-control" id="rDia" name="diastolica" min="30" max="200" placeholder="80">
+                        </div>
+                        <div class="col-12 col-sm-6">
+                            <label for="rBpm" class="form-label">Batimentos (bpm)</label>
+                            <input type="number" class="form-control" id="rBpm" name="bpm" min="20" max="250" placeholder="Ex.: 70">
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">CANCELAR</button>
+                    <button type="submit" class="btn btn-success">SALVAR</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
